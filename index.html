@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Password Generator App</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+  />
+
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <section class="box">
+      <div class="upper">
+        <h1>
+          <i class="fa fa-lock"></i>
+          Password Generator
+        </h1>
+
+        <div class="password-row">
+          <div id="password">Click generate</div>
+          <button id="copyBtn" type="button" title="Copy password">
+            <i class="fa fa-copy"></i>
+          </button>
+        </div>
+
+        <div class="strength">
+          <span>Password strength</span>
+          <strong id="strengthText">Weak</strong>
+        </div>
+
+        <div class="range-container">
+          <label for="passRange">
+            Password Length:
+            <span id="passRangeValue">8</span>
+          </label>
+
+          <input type="range" min="4" max="30" value="8" id="passRange" />
+        </div>
+
+        <div class="checkboxes">
+          <div class="form-control">
+            <label for="uppercase">Include uppercase</label>
+            <input type="checkbox" id="uppercase" checked />
+          </div>
+
+          <div class="form-control">
+            <label for="numbers">Include numbers</label>
+            <input type="checkbox" id="numbers" checked />
+          </div>
+
+          <div class="form-control">
+            <label for="symbols">Include symbols</label>
+            <input type="checkbox" id="symbols" />
+          </div>
+        </div>
+      </div>
+
+      <button id="genBtn" type="button">Generate Password</button>
+    </section>
+  </main>
+</body>
+</html>
